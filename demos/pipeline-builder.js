@@ -24,7 +24,7 @@ export default function mount(root, lang) {
     "6<2": T("你还不知道要合规到哪国——买家决定豁免，豁免决定转账规则。技术先行 = 提前返工。", "You don't yet know which country you must comply with — buyers pick the exemption, the exemption picks the transfer rules. Tech first = rework first."),
     "6<3": T("合约的转账逻辑是结构的函数：SPV 还是基金、代币是不是登记簿，全在③决定。", "Transfer logic is a function of the structure: SPV or fund, token-as-register or not — all decided in ③."),
     "9<5": T("先发行再报备？证券法不是产品债务，不能迭代还清（阶段 12 的红旗第一条）。", "Issue first, file later? Securities law isn't product debt you can iterate away (red flag #1 in Stage 12)."),
-    "11<9": T("二级市场排在一级之前 = 没有持有人的橱窗。阶段 10.6 闪回：50 个持有人的“流动性”只是一个 0 成交的挂牌。", "Secondary before primary = a shop window with no holders. Stage 10.6 flashback: “liquidity” for 50 holders is just a listing with zero volume."),
+    "11<9": T("二级市场排在一级之前 = 没有持有人的橱窗。阶段 10.7 闪回：50 个持有人的“流动性”只是一个 0 成交的挂牌。", "Secondary before primary = a shop window with no holders. Stage 10.7 flashback: “liquidity” for 50 holders is just a listing with zero volume."),
     "11<1": T("在验证需求之前就谈场地，是把“建好了没人来”写进项目计划书。", "Courting venues before validating demand writes “built it, nobody came” into your project plan."),
     "3<2": T("结构要为法域服务：先定 Reg D / Reg S / MiCA，再决定注册在哪、包成什么。", "Structure serves jurisdiction: settle Reg D / Reg S / MiCA first, then decide where to register and what shell to use."),
     "4<3": T("文件描述的是结构。结构没定，PPM 里写什么？", "Documents describe the structure. With no structure settled, what would the PPM say?"),

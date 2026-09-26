@@ -18,7 +18,7 @@ export default function mount(root, lang) {
     { id: "auditlink", label: T("“已审计”→ 链接到一份营销 PDF", "“Audited” → links to a marketing PDF"), flag: true, weight: "major",
       why: T("真审计报告有事务所抬头、范围声明、发现项清单和被审地址。链到宣传册 = 没有报告（阶段 12.2④）。", "A real audit has a firm's letterhead, a scope statement, a findings list, and the address covered. A link to a brochure means there is no report (Stage 12.2).") },
     { id: "logo", label: T("合作方 logo：某知名托管机构", "Partner logo: a well-known custodian"), flag: true, weight: "major",
-      why: T("社会证明陷阱：新闻稿里的合作方 ≠ 文件里的义务。去 PPM 与托管协议里搜这个名字，查无此名则法律上不存在（阶段 10.6）。", "The social-proof trap: a press-release partner ≠ a documented obligation. Search the PPM and custody agreement for the name; absent there, it doesn't legally exist (Stage 10.6).") },
+      why: T("社会证明陷阱：新闻稿里的合作方 ≠ 文件里的义务。去 PPM 与托管协议里搜这个名字，查无此名则法律上不存在（阶段 10.7）。", "The social-proof trap: a press-release partner ≠ a documented obligation. Search the PPM and custody agreement for the name; absent there, it doesn't legally exist (Stage 10.7).") },
     { id: "docs", label: T("页脚：Offering Documents（PDF）", "Footer: Offering Documents (PDF)"), flag: false,
       why: T("无辜元素：提供发行文件是正常且必要的。真正该做的是<b>点进去用七问协议读它</b>（阶段 12.2），而不是把它当红旗。", "Innocent: providing offering documents is normal and necessary. The right move is to <b>open it and run the seven-question protocol</b> (Stage 12.2), not flag it.") },
     { id: "contract", label: T("合约地址（源码已验证）", "Contract address (source verified)"), flag: false,

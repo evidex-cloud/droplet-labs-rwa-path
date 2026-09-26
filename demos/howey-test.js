@@ -69,7 +69,7 @@ export default function mount(root, lang) {
         T("买它是赌金价涨，成立。", "You buy it betting gold rises — yes."),
         T("关键：利润来自金价波动，不是 Paxos 的经营努力——它只是保管员。", "The key: profit comes from the gold price, not Paxos's efforts — Paxos just vaults the bars."),
       ],
-      verdict: T("大概率非证券 → 商品分析，像直接持有金条（阶段 10.5）。", "Most likely not a security → commodity analysis, like holding the bar itself (Stage 10.5)."),
+      verdict: T("大概率非证券 → 商品分析，像直接持有金条（阶段 10.6）。", "Most likely not a security → commodity analysis, like holding the bar itself (Stage 10.6)."),
       sec: false,
     },
     {
@@ -81,7 +81,7 @@ export default function mount(root, lang) {
         T("买它就是为了收益。", "You buy it for the yield."),
         T("陷阱题：它是 note（票据），正式分析走 Reves “家族相似”测试而非 Howey——结论殊途同归。", "Trick question: it's a note — the formal analysis runs Reves's family-resemblance test, not Howey — same destination by another road."),
       ],
-      verdict: T("证券（经 Reves 测试）→ 走 Reg S 只卖非美国人（阶段 10.2）。", "Security (via Reves) → sold under Reg S to non-US persons only (Stage 10.2)."),
+      verdict: T("证券（经 Reves 测试）→ 走 Reg S 只卖非美国人（阶段 10.3）。", "Security (via Reves) → sold under Reg S to non-US persons only (Stage 10.3)."),
       sec: true,
     },
   ];

@@ -5,11 +5,11 @@ export default function mount(root, lang) {
 
   const COMPS = [
     { k: "base", label: T("基准利率", "Base rate"), max: 8, col: "var(--green)", note: T("短期国债（阶段 3.2）", "Short T-bills (Stage 3.2)") },
-    { k: "spread", label: T("信用利差", "Credit spread"), max: 12, col: "var(--orange-ink)", note: T("违约概率 × 损失率（阶段 10.3）", "Default prob × loss severity (Stage 10.3)") },
+    { k: "spread", label: T("信用利差", "Credit spread"), max: 12, col: "var(--orange-ink)", note: T("违约概率 × 损失率（阶段 10.4）", "Default prob × loss severity (Stage 10.4)") },
     { k: "illiq", label: T("流动性溢价", "Illiquidity premium"), max: 6, col: "var(--orange-ink)", note: T("锁定期与闸门的补偿（阶段 3.5）", "Pay for lockups & gates (Stage 3.5)") },
     { k: "lev", label: T("杠杆", "Leverage"), max: 15, col: "var(--red)", note: T("放大收益，也放大归零速度（阶段 9.3）", "Amplifies yield and wipeout speed (Stage 9.3)") },
     { k: "emis", label: T("代币补贴", "Token incentives"), max: 15, col: "var(--red)", note: T("按构造有限——写上到期日", "Finite by construction — write the expiry date") },
-    { k: "fees", label: T("− 费用堆栈", "− Fee stack"), max: 3, col: "var(--muted)", note: T("管理费 + 包装叠加 + 价差（阶段 10.2）", "Mgmt + stacked wrappers + spreads (Stage 10.2)") },
+    { k: "fees", label: T("− 费用堆栈", "− Fee stack"), max: 3, col: "var(--muted)", note: T("管理费 + 包装叠加 + 价差（阶段 10.3）", "Mgmt + stacked wrappers + spreads (Stage 10.3)") },
   ];
 
   const PRESETS = {

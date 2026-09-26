@@ -61,7 +61,7 @@ export default function mount(root, lang) {
       vendors: ["ATS / venue", "Distributor", "DeFi protocol"],
       risk: T("流动性外环（不是某一层，是放大器）", "The liquidity ring (not a layer — an amplifier)"),
       fail: T("没人来买，或来了走不掉", "Nobody comes, or those who came can't leave"),
-      breaks: T("产品在法律与技术上完美，却没有入口也没有出口——阶段 10.6 的第一死因原样重现。", "Legally and technically flawless, with no way in and no way out — Stage 10.6's death cause #1, replayed exactly."),
+      breaks: T("产品在法律与技术上完美，却没有入口也没有出口——阶段 10.7 的第一死因原样重现。", "Legally and technically flawless, with no way in and no way out — Stage 10.7's death cause #1, replayed exactly."),
       buy: { vendors: 2, months: 5, lic: 1 }, build: { vendors: 0, months: 30, lic: 1 },
     },
   ];

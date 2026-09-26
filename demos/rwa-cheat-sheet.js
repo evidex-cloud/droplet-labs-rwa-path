@@ -56,7 +56,7 @@ export default function mount(root, lang) {
     { c: "fx", f: "NAV", b: T("NAV = （资产 − 负债）÷ 份额，由基金行政方每日计算", "NAV = (assets − liabilities) ÷ shares, computed daily by the fund administrator"), x: "3.3" },
     { c: "fx", f: T("收益分解", "Yield decomposition"), b: T("净收益 = 底层收益 − 费用堆 ± 杠杆 ± 期限/信用溢价 − 未披露风险折价", "Net = underlying − fee stack ± leverage ± term/credit premium − undisclosed risk discount"), x: "12.4" },
     { c: "fx", f: T("风险溢价", "Risk premium"), b: T("产品收益 − 同期限国债 = 溢价；解释不了的部分就是你没看见的风险", "Product yield − same-tenor treasury = premium; whatever won't decompose is the risk you can't see"), x: "12.4" },
-    { c: "fx", f: T("选型因果链", "The selection causal chain"), b: T("先选买家 → 买家选法律 → 法律选结构 → 结构选技术；倒着走的死在 10.6", "Buyers → law → structure → technology; running it backwards ends in Stage 10.6"), x: "13.3" },
+    { c: "fx", f: T("选型因果链", "The selection causal chain"), b: T("先选买家 → 买家选法律 → 法律选结构 → 结构选技术；倒着走的死在 10.6", "Buyers → law → structure → technology; running it backwards ends in Stage 10.7"), x: "13.3" },
     { c: "fx", f: T("发行现实区间", "Issuance reality band"), b: T("认真的首次发行：4–9 个月、15 万–100 万美元以上；技术部署只占几天", "A serious first issuance: 4–9 months, $150k–$1M+; deployment is days of it"), x: "13.2" },
     { c: "fx", f: T("供应商数量", "Vendor count"), b: T("组装一个平台通常签 6–10 家：中介没消失，只是重新专业化", "Assembling a platform usually means 6–10 vendors: intermediaries re-specialized, not vanished"), x: "13.1" },
     // 阶段要点

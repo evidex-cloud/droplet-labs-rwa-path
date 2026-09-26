@@ -19,7 +19,7 @@ export default function mount(root, lang) {
         T("承诺：“把不流动的酒店股权变成可自由交易的代币”", "Promise: “turn illiquid resort equity into freely tradable tokens”"),
         T("数据：发行完成后，二级成交量长年近乎为零；持有人找不到下一个买家", "Data: after the raise, secondary volume sat near zero for years; holders found no next buyer"),
       ],
-      ans: ["demand"], lesson: T("阶段 9.1 + 阶段 10.4", "Stage 9.1 + Stage 10.4"),
+      ans: ["demand"], lesson: T("阶段 9.1 + 阶段 10.5", "Stage 9.1 + Stage 10.5"),
       story: T("发行做成了，分销没做。把酒店切碎乘的是持有人数，不是买家数——流动性幻觉的原型。这一代的结构性错误：相信“先代币化，流动性自然会来”。", "Issuance succeeded; distribution never existed. Slicing a hotel multiplies holders, not buyers — the prototype of the liquidity illusion. The era's structural error: believing “tokenize it and liquidity will come.”"),
     },
     {
@@ -69,7 +69,7 @@ export default function mount(root, lang) {
         T("承诺：给碳市场带来流动性与透明度", "Promise: bring liquidity and transparency to carbon markets"),
         T("数据：2022 年 Verra 直接宣布禁止已签发信用代币化；桥上代币瞬间成为孤儿", "Data: in 2022 Verra prohibited tokenizing issued credits outright; the bridged tokens were orphaned instantly"),
       ],
-      ans: ["ops"], lesson: T("阶段 5.3 + 阶段 10.5", "Stage 5.3 + Stage 10.5"),
+      ans: ["ops"], lesson: T("阶段 5.3 + 阶段 10.6", "Stage 5.3 + Stage 10.6"),
       story: T("代币的效力寄生在一个你不控制的链下登记处上。登记权威改规则，代币当场失效——运维塌方的变种：你依赖的机构随时可以掀桌。", "A token's force is parasitic on an off-chain registry you do not control. The registry authority changed the rules and the token died on the spot — the operational-collapse variant where the institution you depend on can flip the table at will."),
     },
   ];

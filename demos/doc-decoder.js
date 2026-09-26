@@ -44,7 +44,7 @@ export default function mount(root, lang) {
       sec: T("§8 费用", "§8 Fees"),
       text: T("“管理费 1.25%/年；此外基金投资的标的基金另收 0.40% 管理费。”", "“Management fee 1.25%/yr; underlying funds in which the Fund invests charge a further 0.40%.”"),
       verdict: "y",
-      why: T("Q5 需要你做加法：1.25% + 0.40% = 1.65% 全包拖累。披露是诚实的（所以不是红），但对国债类产品来说这层数太厚了（阶段 10.2 的包装叠包装）。", "Q5 needs your arithmetic: 1.25% + 0.40% = 1.65% all-in drag. The disclosure is honest (hence not red), but that's a thick stack for a Treasury-type product (Stage 10.2's wrapper-on-wrapper)."),
+      why: T("Q5 需要你做加法：1.25% + 0.40% = 1.65% 全包拖累。披露是诚实的（所以不是红），但对国债类产品来说这层数太厚了（阶段 10.3 的包装叠包装）。", "Q5 needs your arithmetic: 1.25% + 0.40% = 1.65% all-in drag. The disclosure is honest (hence not red), but that's a thick stack for a Treasury-type product (Stage 10.3's wrapper-on-wrapper)."),
       fills: 5,
     },
     {

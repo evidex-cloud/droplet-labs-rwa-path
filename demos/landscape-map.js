@@ -5,12 +5,12 @@ export default function mount(root, lang) {
 
   // size: 相对面积权重; diff: 代币化难度 1易-6难; growth: 增速排名 1最快
   const sectors = [
-    { icon: "💵", name: T("稳定币", "Stablecoins"), size: T("≈ $2500–3000 亿", "≈ $250–300B"), sz: 6, diff: 1, growth: 3, stars: "★★★★★",
-      leaders: "USDT · USDC", legal: T("对发行方的美元索赔权（GENIUS 法案 / MiCA EMT）", "A dollar claim on the issuer (GENIUS Act / MiCA EMT)"),
+    { icon: "💵", name: T("稳定币", "Stablecoins"), size: T("千亿级（2025 快照 $2500–3000 亿）", "hundreds of $B (2025 snap $250–300B)"), sz: 6, diff: 1, growth: 3, stars: "★★★★★",
+      leaders: "USDT · USDC · (USYC = yield MMF, not a stablecoin)", legal: T("对发行方的美元索赔权（GENIUS 法案 / MiCA EMT）", "A dollar claim on the issuer (GENIUS Act / MiCA EMT)"),
       why: T("五因子几乎全满 + “不关门的美元”刚需——所以最先跑通、规模碾压全场。", "Near-perfect factor score plus rigid demand for “dollars that never close” — first to work, dwarfs the field.") },
-    { icon: "🏛️", name: T("代币化国债", "Tokenized Treasuries"), size: T("≈ $70–80 亿", "≈ $7–8B"), sz: 4, diff: 2, growth: 1, stars: "★★★★☆",
-      leaders: "BUIDL · BENJI · Ondo", legal: T("基金份额（Reg D 等证券规则）", "Fund shares (Reg D and other securities rules)"),
-      why: T("T-Bill 五项全满：同质、主权信用、生息 4–5%、法律成熟、纯电子——增速全场第一。", "T-bills score five for five: fungible, sovereign, 4–5% yield, mature law, purely electronic — fastest growth on the board.") },
+    { icon: "🏛️", name: T("代币化国债", "Tokenized Treasuries"), size: T("2025 ≈$70–80亿 · 2026 ≈$148–160亿级", "2025 ≈$7–8B · 2026 ≈$14.8–16B class"), sz: 4, diff: 2, growth: 1, stars: "★★★★☆",
+      leaders: "BUIDL · USYC · BENJI · Ondo", legal: T("基金份额（Reg D 等证券规则）", "Fund shares (Reg D and other securities rules)"),
+      why: T("T-Bill 五项全满：同质、主权信用、会生息（利率随快照变）、法律成熟、纯电子。2026 区间请核 rwa.xyz。", "T-bills score five for five: fungible, sovereign, yielding (snapshot rate), mature law, purely electronic. 2026 ranges: verify rwa.xyz.") },
     { icon: "🏦", name: T("私募信贷", "Private credit"), size: T("链上余额 $100 亿+", "$10B+ on-chain"), sz: 4.4, diff: 4, growth: 2, stars: "★★★☆☆",
       leaders: "Figure · Maple · Centrifuge", legal: T("贷款收益权的票据/基金份额", "Notes or fund interests in loan pools"),
       why: T("闷声的巨头：Figure 的 HELOC 流水线占大头；Maple/Goldfinch 交过违约学费——选平台比选品类重要。", "The quiet giant: Figure's HELOC pipeline holds most balances; Maple/Goldfinch paid default tuition — platform choice beats category choice.") },
@@ -24,7 +24,7 @@ export default function mount(root, lang) {
       leaders: "RealT", legal: T("持有房产的 SPV 权益（登记处不认代币）", "Equity in a property-holding SPV (registries don't recognize tokens)"),
       why: T("最直觉的用例、最难的品类：非标、法律重、未电子化——碎片 ≠ 流动性。", "The most intuitive use case, the hardest category: non-standard, law-heavy, not electronic — and fractions ≠ liquidity.") },
     { icon: "📈", name: T("股票", "Equities"), size: T("试点 · 零头", "Pilots · crumbs"), sz: 1.5, diff: 5, growth: 7, stars: "★½",
-      leaders: T("Robinhood 欧洲 · xStocks", "Robinhood EU · xStocks"), legal: T("多为跟踪股价的衍生品/凭证——无投票权、不上股东名册", "Mostly price-tracking derivatives/certificates — no vote, not on the register"),
+      leaders: T("名册路径如 Superstate · 合成如 Robinhood EU / xStocks", "Register path e.g. Superstate · synthetics e.g. Robinhood EU / xStocks"), legal: T("三种模型：名册真股份 / 存托IOU / 合成追踪器（无投票权）", "Three models: register shares / depositary IOU / synthetic trackers (no vote)"),
       why: T("要等公司法认可链上股东名册（特拉华/怀俄明已开口子）——比想象的慢。", "Waits on corporate law recognizing on-chain registers (Delaware/Wyoming cracked the door) — slower than people expect.") },
   ];
 
@@ -38,7 +38,7 @@ export default function mount(root, lang) {
 
   root.innerHTML = `
     <div class="demo">
-      <div class="demo-head">${T("🗺️ RWA 全景地图（截至 2025）", "🗺️ The RWA landscape map (as of 2025)")}</div>
+      <div class="demo-head">${T("🗺️ RWA 全景地图（2025 快照 · 2026 区间）", "🗺️ The RWA landscape map (2025 snapshot · 2026 ranges)")}</div>
       <div class="demo-switch" id="lm-modes">${modes.map((m, i) => `<button class="demo-btn${i === 0 ? " active" : ""}" data-m="${i}">${m.label}</button>`).join("")}</div>
       <div class="demo-label" id="lm-cap" style="margin:4px 0 8px"></div>
       <div id="lm-grid"></div>

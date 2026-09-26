@@ -25,9 +25,9 @@ export default function mount(root, lang) {
       name: "USDY", scores: [1, 2, 2, 2, 2, 2],
       liq: T("流动性：铸造后 40+ 天锁定，之后链上可转", "Liquidity: 40+ day lock after mint, then transferable on-chain"),
       why: [
-        T("底层仍是短期国债类资产（阶段 10.2）", "Underlying is still short-dated Treasuries (Stage 10.2)"),
-        T("Ondo 比贝莱德年轻得多，履历更短（阶段 10.2）", "Ondo is far younger than BlackRock (Stage 10.2)"),
-        T("收益型票据而非注册基金——结构多绕一层（阶段 10.2）", "A yield-bearing note, not a registered fund (Stage 10.2)"),
+        T("底层仍是短期国债类资产（阶段 10.3）", "Underlying is still short-dated Treasuries (Stage 10.3)"),
+        T("Ondo 比贝莱德年轻得多，履历更短（阶段 10.3）", "Ondo is far younger than BlackRock (Stage 10.3)"),
+        T("收益型票据而非注册基金——结构多绕一层（阶段 10.3）", "A yield-bearing note, not a registered fund (Stage 10.3)"),
         T("托管安排正规但层级更多（阶段 3.4）", "Proper custody but more intermediation (Stage 3.4)"),
         T("有第三方核验与定期披露（阶段 4.2）", "Third-party verification & periodic disclosure (Stage 4.2)"),
         T("合约较简单，链上足迹小于 BUIDL（阶段 6）", "Simpler contracts, smaller footprint than BUIDL (Stage 6)"),
@@ -35,10 +35,10 @@ export default function mount(root, lang) {
     },
     credit: {
       name: T("信贷池", "Credit pool"), scores: [4, 3, 3, 2, 3, 3],
-      liq: T("流动性：差——违约后近乎冻结（阶段 10.3）", "Liquidity: poor — near-frozen after a default (Stage 10.3)"),
+      liq: T("流动性：差——违约后近乎冻结（阶段 10.4）", "Liquidity: poor — near-frozen after a default (Stage 10.4)"),
       why: [
-        T("无抵押新兴市场金融科技贷款，违约史真实存在（阶段 10.3）", "Unsecured EM fintech loans with real default history (Stage 10.3)"),
-        T("依赖借款方运营与催收能力（阶段 10.3）", "Depends on borrower ops & servicing (Stage 10.3)"),
+        T("无抵押新兴市场金融科技贷款，违约史真实存在（阶段 10.4）", "Unsecured EM fintech loans with real default history (Stage 10.4)"),
+        T("依赖借款方运营与催收能力（阶段 10.4）", "Depends on borrower ops & servicing (Stage 10.4)"),
         T("跨国追索：诉讼在乌干达/肯尼亚法院（阶段 5.4）", "Cross-border recourse: courts in Uganda/Kenya (Stage 5.4)"),
         T("信贷无实物可托管，退化为合同管理（阶段 3.5）", "Nothing physical to custody; contract management (Stage 3.5)"),
         T("NAV 依赖借款方报数（阶段 8.2）", "NAV relies on borrower-reported numbers (Stage 8.2)"),
@@ -51,7 +51,7 @@ export default function mount(root, lang) {
       why: [
         T("可能真买了点国债当道具——资产层是诱饵（阶段 12.1⑤）", "May hold some real T-bills as props — the asset layer is bait (Stage 12.1)"),
         T("团队匿名，却握着管理员密钥（阶段 6.5）", "Anonymous team holding admin keys (Stage 6.5)"),
-        T("注册处查无实体：请求权可能不存在（阶段 10.6）", "No entity in any registry: the claim may not exist (Stage 10.6)"),
+        T("注册处查无实体：请求权可能不存在（阶段 10.7）", "No entity in any registry: the claim may not exist (Stage 10.7)"),
         T("“合作托管方”无名无姓（阶段 4.2）", "A nameless “partner custodian” (Stage 4.2)"),
         T("无鉴证、无 PoR、无 NAV 来源（阶段 8.3）", "No attestation, no PoR, no NAV source (Stage 8.3)"),
         T("合约未验证源码（阶段 12.3）", "Unverified contract source (Stage 12.3)"),

@@ -71,7 +71,7 @@ export default function mount(root, lang) {
       model: { law: 2, cus: 1, dat: 2, buy: 3 },
       why: {
         law: T("信用的法律性质在各法域都含糊。", "The legal nature of a credit is ambiguous nearly everywhere."),
-        cus: T("注册表拔线过一次，桥是断的（阶段 10.5）。", "The registry pulled the plug once; the bridge is broken (Stage 10.5)."),
+        cus: T("注册表拔线过一次，桥是断的（阶段 10.6）。", "The registry pulled the plug once; the bridge is broken (Stage 10.6)."),
         dat: T("质量与增量性争议不断，价格分层混乱。", "Quality and additionality are disputed; pricing is fragmented."),
         buy: T("企业净零承诺提供真实但周期性的需求。", "Corporate net-zero pledges give real but cyclical demand."),
       },
